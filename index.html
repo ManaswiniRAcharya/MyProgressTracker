@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rise: My Heroine Journey</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars-bg" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div>
+        <h1 class="brand-title">Rise: My Heroine Journey</h1>
+        <p class="brand-sub" id="headerSub">Royal Personal Growth Sanctuary</p>
+      </div>
+      <div class="hud-pills">
+        <span class="pill" id="flamePill">🔥 0d</span>
+        <span class="pill" id="shieldPill">🛡️ 0/2</span>
+        <span class="pill" id="levelPill">✨ Seeker (0 XP)</span>
+        <span class="pill" id="modePill">🌿 Live</span>
+      </div>
+    </header>
+
+    <div id="bannersArea"></div>
+
+    <nav class="nav-bar" id="navBar" aria-label="Main sections">
+      <button class="nav-btn active" data-page="today">Today</button>
+      <button class="nav-btn" data-page="goals">Goals</button>
+      <button class="nav-btn" data-page="progress">Progress</button>
+      <button class="nav-btn" data-page="journal">Journal</button>
+      <button class="nav-btn" data-page="news">Daily News</button>
+      <button class="nav-btn" data-page="treasure">Treasure Room</button>
+      <button class="nav-btn" data-page="dreams">Dream Board</button>
+      <button class="nav-btn" data-page="settings">Settings</button>
+    </nav>
+
+    <main id="pageContainer"></main>
+  </div>
+
+  <!-- Treasure Chest Modal -->
+  <div class="modal-backdrop" id="chestModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div id="chestModalIcon" style="font-size:3.2rem;" class="chest-opening">👑</div>
+      <h2 id="chestModalTitle" style="color:var(--gold-bright);margin:8px 0;">Royal Treasure Unlocked</h2>
+      <p id="chestModalMsg" style="font-size:1.05rem;line-height:1.55;"></p>
+      <div style="margin-top:16px;">
+        <button class="btn btn-gold" id="closeChestModal">Claim &amp; Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="messages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
